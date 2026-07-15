@@ -1,4 +1,4 @@
-# Purchase Transaction API
+# Purchase Transaction API - Greaziel
 
 Spring Boot microservice to:
 
