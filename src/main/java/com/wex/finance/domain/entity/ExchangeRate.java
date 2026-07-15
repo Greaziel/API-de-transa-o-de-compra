@@ -30,6 +30,8 @@ public record ExchangeRate(
 
         @Column("created_at")
         LocalDateTime createdAt
+
+	String CPF;
 ) {
     public ExchangeRate(String currency, Integer quarter, Integer year, LocalDate rateDate, BigDecimal rate) {
         this(null, currency, quarter, year, rateDate, rate, LocalDateTime.now());
